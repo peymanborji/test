@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/insert" method="POST">
+        @csrf
+        <input type="text" placeholder="اسم را وارد کنید" id="name" name="name"><br>
+        <input type="text" placeholder="پیام خود را وارد کنید" id="content" name="content"><br>
+        <input type="submit" id="submit">
+    </form>
+</body>
+</html>
